@@ -1,3 +1,5 @@
+![Sakura Night Performance Monitor](assets/dashboard.png)
+
 # Sakura Night Performance Monitor
 
 A single-screen performance dashboard for Windows gaming laptops featuring CPU/GPU temperatures, battery status, and playtime — in Sakura Night anime theme with Ruka Sarashina.
